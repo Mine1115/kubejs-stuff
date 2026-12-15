@@ -4,6 +4,7 @@ ServerEvents.recipes(event => {
     'minecraft:sugar',
   ])
   event.shapeless('minecraft:sap_bottle', [
-    'minecraft:glass_bottle'
-    'minecraft:stripped_oak_log'
+    'minecraft:glass_bottle',
+    'minecraft:stripped_oak_log',
   ])
+})
