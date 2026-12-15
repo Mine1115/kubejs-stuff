@@ -22,7 +22,7 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
-        event.custom({
+      event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
                 "item": "minecraft:dirt"
@@ -33,6 +33,25 @@ ServerEvents.recipes(event => {
             "result": {
                 "count": 1,
                 "id": "cobblemon:tamato_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+                
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": "exdeorum:string_mesh"
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:medicinal_leek"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
