@@ -680,12 +680,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:normal_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -698,12 +698,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:fire_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -716,12 +716,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:water_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -734,12 +734,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:grass_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -752,12 +752,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:electric_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -770,12 +770,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:ice_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -788,12 +788,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:fighting_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -806,12 +806,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:poison_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -824,12 +824,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:ground_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -842,12 +842,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:flying_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -860,12 +860,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:psychic_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -878,12 +878,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:bug_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -896,12 +896,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:rock_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -914,12 +914,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:ghost_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -932,12 +932,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:dragon_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -950,12 +950,12 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:dark_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -968,12 +968,30 @@ ServerEvents.recipes(event => {
                 "item": meshs[i]
             },
             "result": {
-                "count": 1,
+                "count": 1+i,
                 "id": "cobblemon:steel_gem"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
-                "n": 1.0,
+                "n": 1.0+i,
+                "p": 0.25
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:amethyst_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1+i,
+                "id": "cobblemon:fairy_gem"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0+i,
                 "p": 0.25
             }
         })
@@ -987,12 +1005,12 @@ ServerEvents.recipes(event => {
             },
             "result": {
                 "count": 1,
-                "id": "cobblemon:fairy_gem"
+                "id": "mega_showdown:stellar_tera_shard"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
                 "n": 1.0,
-                "p": 0.25
+                "p": 0.025*i
             }
         })
     }
