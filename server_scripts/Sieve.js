@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
                 "item": "minecraft:dirt"
             },
             "mesh": {
-                "item": "exdeorum:string_mesh"
+                "item": meshs[i]
             },
             "result": {
                 "count": 1,
@@ -47,7 +47,7 @@ ServerEvents.recipes(event => {
                 "item": "minecraft:dirt"
             },
             "mesh": {
-                "item": "exdeorum:string_mesh"
+                "item": meshs[i]
             },
             "result": {
                 "count": 1,
@@ -59,13 +59,13 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
-                event.custom({
+        event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
                 "item": "minecraft:dirt"
             },
             "mesh": {
-                "item": "exdeorum:string_mesh"
+                "item": meshs[i]
             },
             "result": {
                 "count": 1,
@@ -77,13 +77,13 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
-                event.custom({
+        event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
                 "item": "minecraft:dirt"
             },
             "mesh": {
-                "item": "exdeorum:string_mesh"
+                "item": meshs[i]
             },
             "result": {
                 "count": 1,
@@ -95,13 +95,13 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
-                event.custom({
+        event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
                 "item": "minecraft:dirt"
             },
             "mesh": {
-                "item": "exdeorum:string_mesh"
+                "item": meshs[i]
             },
             "result": {
                 "count": 1,
@@ -119,7 +119,7 @@ ServerEvents.recipes(event => {
                 "item": "minecraft:dirt"
             },
             "mesh": {
-                "item": "exdeorum:string_mesh"
+                "item": meshs[i]
             },
             "result": {
                 "count": 1,
@@ -137,7 +137,7 @@ ServerEvents.recipes(event => {
                 "item": "minecraft:dirt"
             },
             "mesh": {
-                "item": "exdeorum:string_mesh"
+                "item": meshs[i]
             },
             "result": {
                 "count": 1,
