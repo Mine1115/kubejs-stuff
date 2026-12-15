@@ -1,7 +1,7 @@
 ServerEvents.recipes(event => {
   event.shapeless('minecraft:honey_bottle', [
-    'kubejs:sap_bottle'
-    'minecraft:sugar'
+    'kubejs:sap_bottle',
+    'minecraft:sugar',
   ])
   event.shapeless('minecraft:sap_bottle', [
     'minecraft:glass_bottle'
