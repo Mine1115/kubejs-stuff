@@ -22,6 +22,25 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
+      event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": "exdeorum:string_mesh"
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:tamato_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+                
         event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
@@ -33,6 +52,96 @@ ServerEvents.recipes(event => {
             "result": {
                 "count": 1,
                 "id": "cobblemon:medicinal_leek"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+                event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": "exdeorum:string_mesh"
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:grepa_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+                event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": "exdeorum:string_mesh"
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:hondew_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+                event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": "exdeorum:string_mesh"
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:qualot_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": "exdeorum:string_mesh"
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:kelpy_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": "exdeorum:string_mesh"
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:pomeg_berry"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
