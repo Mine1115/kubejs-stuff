@@ -123,7 +123,7 @@ ServerEvents.recipes(event => {
             },
             "result": {
                 "count": 1,
-                "id": "cobblemon:kelpy_berry"
+                "id": "cobblemon:kelpsy_berry"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
