@@ -22,7 +22,7 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
-      event.custom({
+        event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
                 "item": "minecraft:dirt"
@@ -40,7 +40,60 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
-                
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:chople_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:chesto_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:babiri_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
         event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
