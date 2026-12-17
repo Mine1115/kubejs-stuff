@@ -32,6 +32,24 @@ ServerEvents.recipes(event => {
             },
             "result": {
                 "count": 1,
+                "id": "cobblemon:yache_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
                 "id": "cobblemon:tamato_berry"
             },
             "result_amount": {
