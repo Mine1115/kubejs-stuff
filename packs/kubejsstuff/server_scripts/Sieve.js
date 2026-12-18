@@ -1120,5 +1120,23 @@ ServerEvents.recipes(event => {
                 "p": 0.15
             }
         })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:soul_sand"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "mysticalagriculture:soulium_dust"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.15
+            }
+        })
     }
 })
