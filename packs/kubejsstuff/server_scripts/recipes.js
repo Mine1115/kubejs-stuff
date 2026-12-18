@@ -24,5 +24,16 @@ ServerEvents.recipes(event => {
       B: 'minecraft:blaze_powder',
     }
   )
-
+  event.shaped(
+    Item.of('minecraft:blaze_rod', 1),
+    [
+      ' B ',
+      'BAB',
+      ' B '
+    ],
+    {
+      A: 'minecraft:stick',
+      B: 'minecraft:blaze_powder',
+    }
+  )
 })
