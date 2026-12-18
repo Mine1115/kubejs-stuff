@@ -1,11 +1,11 @@
 ServerEvents.recipes(event => {
   event.shapeless('minecraft:honey_bottle', [
     'kubejs:sap_bottle',
-    'minecraft:sugar',
+    'minecraft:sugar'
   ])
-  event.shapeless('minecraft:sap_bottle', [
+  event.shapeless('kubejs:sap_bottle', [
     'minecraft:glass_bottle',
-    'minecraft:stripped_oak_log',
+    'minecraft:stripped_oak_log'
   ])
   event.replaceInput(
     { output: 'mega_showdown:tera_orb' },
