@@ -1105,7 +1105,7 @@ ServerEvents.recipes(event => {
         event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
-                "item": "minecraft:amethyst_block"
+                "item": "exdeorum:dust"
             },
             "mesh": {
                 "item": meshs[i]

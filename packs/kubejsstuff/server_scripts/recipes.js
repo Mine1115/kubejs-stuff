@@ -7,4 +7,10 @@ ServerEvents.recipes(event => {
     'minecraft:glass_bottle',
     'minecraft:stripped_oak_log',
   ])
+  event.replaceInput(
+    { output: 'mega_showdown:tera_orb' },
+    'minecraft:calibrated_sculk_sensor',
+    Ingredient.of('minecraft:amethyst_shard')
+  )
+
 })
