@@ -1117,7 +1117,7 @@ ServerEvents.recipes(event => {
             "result_amount": {
                 "type": "minecraft:binomial",
                 "n": 1.0,
-                "p": 0.8
+                "p": 0.15
             }
         })
     }

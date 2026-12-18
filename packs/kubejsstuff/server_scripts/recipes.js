@@ -12,5 +12,17 @@ ServerEvents.recipes(event => {
     'minecraft:calibrated_sculk_sensor',
     Ingredient.of('minecraft:amethyst_shard')
   )
+  event.shaped(
+    Item.of('create:blaze_burner', 1),
+    [
+      'BBB',
+      'BAB',
+      'BBB'
+    ],
+    {
+      A: 'create:empty_blaze_burner',
+      B: 'minecraft:blaze_powder',
+    }
+  )
 
 })
