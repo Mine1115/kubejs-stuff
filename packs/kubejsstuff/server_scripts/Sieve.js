@@ -22,6 +22,24 @@ ServerEvents.recipes(event => {
                 "p": 0.08
             }
         })
+                event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:rawst_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
         event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
