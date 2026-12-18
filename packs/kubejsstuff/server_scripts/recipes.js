@@ -7,6 +7,9 @@ ServerEvents.recipes(event => {
     'minecraft:glass_bottle',
     'minecraft:stripped_oak_log'
   ])
+  event.shapeless(Item.of('minecraft:amethyst_shard', 4), [
+    'minecraft:amethyst_block'
+  ])
   event.replaceInput(
     { output: 'mega_showdown:tera_orb' },
     'minecraft:calibrated_sculk_sensor',
