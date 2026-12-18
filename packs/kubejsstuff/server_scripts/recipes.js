@@ -10,6 +10,9 @@ ServerEvents.recipes(event => {
   event.shapeless(Item.of('minecraft:amethyst_shard', 4), [
     'minecraft:amethyst_block'
   ])
+  event.shapeless(Item.of('minecraft:dirt', 1), [
+    'minecraft:coarse_dirt'
+  ])
   event.replaceInput(
     { output: 'mega_showdown:tera_orb' },
     'minecraft:calibrated_sculk_sensor',
