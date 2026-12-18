@@ -4,7 +4,7 @@
    {
      "id": "torracat_torracat2",
      "variant": "level_up",
-     "result": "torracat2",
+     "result": "kubejs:torracat2",
      "consumeHeldItem": false,
      "learnableMoves": [],
      "requirements": [

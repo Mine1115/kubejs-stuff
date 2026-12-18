@@ -32,24 +32,6 @@ ServerEvents.recipes(event => {
             },
             "result": {
                 "count": 1,
-                "id": "cobblemon:yache_berry"
-            },
-            "result_amount": {
-                "type": "minecraft:binomial",
-                "n": 1.0,
-                "p": 0.08
-            }
-        })
-        event.custom({
-            "type": "exdeorum:sieve",
-            "ingredient": {
-                "item": "minecraft:dirt"
-            },
-            "mesh": {
-                "item": meshs[i]
-            },
-            "result": {
-                "count": 1,
                 "id": "cobblemon:tamato_berry"
             },
             "result_amount": {
@@ -69,6 +51,24 @@ ServerEvents.recipes(event => {
             "result": {
                 "count": 1,
                 "id": "cobblemon:chople_berry"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:dirt"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:yache_berry"
             },
             "result_amount": {
                 "type": "minecraft:binomial",
@@ -1100,6 +1100,24 @@ ServerEvents.recipes(event => {
                 "type": "minecraft:binomial",
                 "n": 1.0,
                 "p": 0.025*i
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:amethyst_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "mysticalagriculture:prosperity_shard"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.8
             }
         })
     }
