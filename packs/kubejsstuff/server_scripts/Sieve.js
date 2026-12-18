@@ -1138,5 +1138,167 @@ ServerEvents.recipes(event => {
                 "p": 0.15
             }
         })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:sand"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:tumblestone"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.15
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:sand"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:black_tumblestone"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.15
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:sand"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:sky_tumblestone"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.15
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:moss_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:red_mint_seeds"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.10
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:moss_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:blue_mint_seeds"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.10
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:moss_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:cyan_mint_seeds"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.10
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:moss_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:pink_mint_seeds"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.10
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:moss_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:green_mint_seeds"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.10
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
+                "item": "minecraft:moss_block"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "cobblemon:white_mint_seeds"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.10
+            }
+        })
     }
 })
