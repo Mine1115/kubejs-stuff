@@ -79,6 +79,24 @@ ServerEvents.recipes(event => {
         event.custom({
             "type": "exdeorum:sieve",
             "ingredient": {
+                "item": "exdeorum:crushed_end_stone"
+            },
+            "mesh": {
+                "item": meshs[i]
+            },
+            "result": {
+                "count": 1,
+                "id": "kubejs:dragon_fang"
+            },
+            "result_amount": {
+                "type": "minecraft:binomial",
+                "n": 1.0,
+                "p": 0.08
+            }
+        })
+        event.custom({
+            "type": "exdeorum:sieve",
+            "ingredient": {
                 "item": "minecraft:dirt"
             },
             "mesh": {
